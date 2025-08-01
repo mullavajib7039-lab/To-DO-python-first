@@ -16,7 +16,7 @@ def task():
             print(f"Task '{task_name}' added successfully!")
         elif choice == "2":
             task_name = input("Enter the task name to update: ")
-            if tasks_name in tasks:
+            if task_name in tasks:
                 new_task_name = input("Enter the new task name: ")
                 index = tasks.index(task_name)
                 tasks[index] = new_task_name
